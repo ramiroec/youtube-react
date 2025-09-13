@@ -1,0 +1,6 @@
+@import './styles/theme.css';
+
+/* Small helpers (kept minimal) */
+html, body { height: 100%; }
+.app { min-height: 100vh; }
+
